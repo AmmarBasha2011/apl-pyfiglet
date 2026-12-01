@@ -1,0 +1,20 @@
+{
+  "name": "pyfiglet",
+  "package": "pyfiglet",
+  "version": "1.0.0",
+  "title": "مكتبة pyfiglet — الكتابة الفنية بالحروف للغة APL",
+  "description": "الكتابة الفنية بالحروف. كلمات عربية للغة APL تلف حزمة pyfiglet.",
+  "entry": "pyfiglet_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyfiglet"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyfiglet"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyfiglet"
+}
